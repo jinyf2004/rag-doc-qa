@@ -62,7 +62,8 @@ python ingest.py
 
 ## Connect an LLM (optional)
 
-Set environment variables before starting the app:
+Set environment variables before starting the app, or put them in a `.env`
+file in the project root (loaded automatically, ignored by git):
 
 | Variable | Example | Notes |
 |---|---|---|
