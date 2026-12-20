@@ -78,7 +78,21 @@ Examples of compatible endpoints:
 - SiliconFlow: `https://api.siliconflow.cn/v1` · `Qwen/Qwen2.5-7B-Instruct`
 - Ollama (local): `http://localhost:11434/v1` · `llama3.1`
 
-## Example (extractive mode, no key needed)
+## Example — with an LLM configured (DeepSeek)
+
+```
+Q: How many times are failed webhooks retried?
+
+A (openai-compatible):
+Failed webhooks are retried 3 times with exponential backoff (after 1, 5, and 25 minutes) [1][2].
+
+Q: What is the capital of France?
+
+A (openai-compatible):
+I could not find this information in the documents.
+```
+
+## Example — extractive mode (no key needed)
 
 ```
 Q: How many times are failed webhooks retried?
